@@ -1,0 +1,50 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Stop‑Clock</title>
+<link rel="stylesheet" href="assets/style.css"></head>
+<body>
+<header>
+  <svg class="icon" viewBox="0 0 24 24" fill="#fff" xmlns="http://www.w3.org/2000/svg"><path d="M3 11l9-8 9 8-1.5 1.333L12 5 4.5 12.333 3 11z"/><path d="M5 12v8h14v-8l-7-6-7 6z" opacity=".5"/></svg>
+  <div class="title">NCPD — Gauteng Department of Roads & Transport</div>
+  <nav style="margin-left:auto">
+    <a href="index.html">Home</a>
+    <a href="contractor.html">Contractor</a>
+    <a href="director.html">Director</a>
+    <a href="evidence.html">Evidence</a>
+    <a href="stopclock.html">Stop‑Clock</a>
+    <a href="scoring.html">Scoring</a>
+    <a href="signals.html">Signals</a>
+  </nav>
+</header>
+
+<div class="container">
+  <div class="h1">Stop‑Clock — Base Layer Completion</div>
+  <div class="grid grid-2">
+    <div class="card">
+      <div class="h2">Request</div>
+      <div class="form-row">
+        <div>
+          <label class="small">Category</label>
+          <select class="input"><option>Wayleave Delay (State)</option><option>Design Change (Client)</option><option>Force Majeure</option></select>
+        </div>
+        <div>
+          <label class="small">Duration</label>
+          <input class="input" value="10 days"/>
+        </div>
+      </div>
+      <label class="small">Reason</label>
+      <input class="input" value="Awaiting municipal approval"/>
+      <br>
+      <button class="btn" onclick="approveStopClock()">Approve (simulate)</button>
+    </div>
+    <div class="card">
+      <div class="h2">Status</div>
+      <div id="sc-status"><span class="badge amber">Pending</span></div>
+      <br>
+      <div class="kpi"><div style="width:160px">Planned (Baseline)</div><div class="bar"><span style="width:65%"></span></div><div>65%</div></div>
+      <div class="kpi"><div style="width:160px">Adjusted Plan</div><div class="bar"><span style="width:80%"></span></div><div>80%</div></div>
+      <div class="small">Approval adds 10 days to plan; schedule KPI recalculates objectively.</div>
+    </div>
+  </div>
+</div>
+<script src="assets/app.js"></script>
+<div class="footer small">Demo only — mock data for show‑and‑tell • © Gauteng Roads (demo)</div></body></html>

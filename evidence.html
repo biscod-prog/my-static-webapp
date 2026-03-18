@@ -1,0 +1,47 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Evidence Ledger</title>
+<link rel="stylesheet" href="assets/style.css"></head>
+<body>
+<header>
+  <svg class="icon" viewBox="0 0 24 24" fill="#fff" xmlns="http://www.w3.org/2000/svg"><path d="M3 11l9-8 9 8-1.5 1.333L12 5 4.5 12.333 3 11z"/><path d="M5 12v8h14v-8l-7-6-7 6z" opacity=".5"/></svg>
+  <div class="title">NCPD — Gauteng Department of Roads & Transport</div>
+  <nav style="margin-left:auto">
+    <a href="index.html">Home</a>
+    <a href="contractor.html">Contractor</a>
+    <a href="director.html">Director</a>
+    <a href="evidence.html">Evidence</a>
+    <a href="stopclock.html">Stop‑Clock</a>
+    <a href="scoring.html">Scoring</a>
+    <a href="signals.html">Signals</a>
+  </nav>
+</header>
+
+<div class="container">
+  <div class="h1">Evidence Ledger — Corridor A12</div>
+  <div class="toolbar">
+    <button class="btn" onclick="addEvidence()">Upload Evidence (simulate)</button>
+    <button class="btn secondary" onclick="verifyEvidence()">Verify Ledger</button>
+  </div>
+  <div class="grid grid-2">
+    <div class="card">
+      <div class="h2">Timeline</div>
+      <ul id="ev-list">
+        <li>2026-02-14 — Site Photo — <span style="color:green">Verified ✔</span></li>
+        <li>2026-02-21 — Asphalt Density Test — <span style="color:green">Verified ✔</span></li>
+        <li>2026-03-01 — Progress Report — <b>Pending Hash</b></li>
+      </ul>
+      <div class="small">Each item is hashed (SHA‑256) and chained in SQL Ledger (demo).</div>
+    </div>
+    <div class="card">
+      <div class="h2">Gallery</div>
+      <div class="gallery">
+        <div class="thumb">Photo 1</div>
+        <div class="thumb">Photo 2</div>
+        <div class="thumb">Test Cert</div>
+        <div class="thumb">Progress</div>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="assets/app.js"></script>
+<div class="footer small">Demo only — mock data for show‑and‑tell • © Gauteng Roads (demo)</div></body></html>
